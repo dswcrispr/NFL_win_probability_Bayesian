@@ -1,0 +1,31 @@
+# NFL Win Probability Bayesian Analysis - Requirements
+# Python 3.12+ compatible versions
+# Generated: 2026-01-10
+
+# Core Data Processing
+pandas==2.2.0
+numpy==1.26.3
+
+# Machine Learning & Statistics
+scikit-learn==1.4.0
+scipy==1.12.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Bayesian Inference - JAX Stack
+# Note: For GPU support, install jax[cuda12] instead of jax
+jax==0.4.23
+jaxlib==0.4.23
+numpyro==0.14.0
+
+# Bayesian Diagnostics (optional but recommended for convergence checking)
+arviz==0.17.0
+
+# Type Checking (development)
+typing-extensions==4.9.0
+
+# Additional utilities
+# For saving/loading models
+# pickle is part of standard library (no install needed)

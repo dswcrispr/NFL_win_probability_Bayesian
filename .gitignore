@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.DS_Store
+.vscode/
+.idea/
+
+# Data and outputs
+data/*.csv
+*.pkl
+*.tmp
+outputs/
+*.log
+
+# Model files
+models/
+*.h5
+*.pt
+*.pth
+
+# Temporary files
+*.swp
+*.swo
+*~

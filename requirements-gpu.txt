@@ -1,0 +1,15 @@
+# NFL Win Probability Bayesian Analysis - GPU Requirements
+# For CUDA 12.x GPU support
+# Python 3.12+ compatible versions
+# Generated: 2026-01-10
+
+# Include base requirements
+-r requirements.txt
+
+# GPU-accelerated JAX (CUDA 12.x)
+# Note: This will override jax and jaxlib from requirements.txt
+--extra-index-url https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
+jax[cuda12]==0.4.23
+
+# Alternative for CUDA 11.x:
+# jax[cuda11_local]==0.4.23
